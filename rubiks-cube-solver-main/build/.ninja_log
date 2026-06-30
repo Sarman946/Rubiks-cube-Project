@@ -1,0 +1,16 @@
+# ninja log v6
+59	1983	8042625279787698	CMakeFiles/rubiks_cube_solver.dir/main.cpp.obj	3068ff2c2c51e0aa
+37	2320	8042625062358268	CMakeFiles/rubiks_cube_solver.dir/Model/RubiksCube.cpp.obj	b9dfc5f8f80cdfa
+1985	2370	8042625299048697	rubiks_cube_solver.exe	70114773a60a53bb
+111	2155	8042625063111056	CMakeFiles/rubiks_cube_solver.dir/PatternDatabases/CornerPatternDatabase.cpp.obj	99d191c449c0bfda
+91	2245	8042625062916010	CMakeFiles/rubiks_cube_solver.dir/PatternDatabases/NibbleArray.cpp.obj	3a0ea18e2d099138
+103	2130	8042625063025009	CMakeFiles/rubiks_cube_solver.dir/PatternDatabases/PatternDatabase.cpp.obj	33bc5e6f53668910
+67	2053	8042625062675985	CMakeFiles/rubiks_cube_solver.dir/Model/RubiksCube1dArray.cpp.obj	7eac86069d8c5289
+79	2048	8042625062787208	CMakeFiles/rubiks_cube_solver.dir/Model/RubiksCubeBitboard.cpp.obj	1bc39c7cd1925f52
+119	2393	8042625063191473	CMakeFiles/rubiks_cube_solver.dir/PatternDatabases/CornerDBMaker.cpp.obj	266844d258a56cb
+55	2028	8042625062546451	CMakeFiles/rubiks_cube_solver.dir/Model/RubiksCube3dArray.cpp.obj	19fec5931016298
+127	394	8042625063269861	CMakeFiles/rubiks_cube_solver.dir/PatternDatabases/math.cpp.obj	2f21b2ca7705ee7e
+264	2982	8042629394298969	build.ninja	eda849595265db1c
+264	2982	8042629394298969	D:/rubiks-cube-solver-main/rubiks-cube-solver-main/build/cmake_install.cmake	eda849595265db1c
+85	3324	8042629395771247	CMakeFiles/rubiks_cube_solver.dir/main.cpp.obj	3068ff2c2c51e0aa
+3327	4837	8042629428180988	rubiks_cube_solver.exe	70114773a60a53bb
